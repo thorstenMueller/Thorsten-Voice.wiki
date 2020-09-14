@@ -6,9 +6,7 @@ All files (configs and checkpoints on google drive.
 
 ## Content of this rc
 * [x] train tacotron2 model based on version 02 of dataset (normalized) with ddc up to 360k steps (thanks to Olaf)
-> Which checkpoints should be provided?
 * [x] train pwgan vocoder model (2,75 mio. steps) thanks to erogol
-> Which checkpoints should be provided?
 * [x] provide audio samples
 * [x] jupyter notebook for testing
 * [x] usage of german phoneme cleaner (thanks to repodiac)
@@ -20,7 +18,8 @@ All files (configs and checkpoints on google drive.
 * soundcloud link
 
 ## How to use
-* Link to Olafs notebook
+* Link to repodiacs repos (phoneme cleaner and dockerfile)
+* Link to ojthiele notebook
 
 ## Known issues
 * Some problems with english words in german sentences
