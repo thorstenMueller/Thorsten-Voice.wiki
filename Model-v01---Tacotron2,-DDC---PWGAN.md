@@ -5,8 +5,10 @@ This early bird rc was published on september, 14th 2020 and is meant for first 
 All files (configs and checkpoints on google drive.
 
 ## Content of this rc
-* [x] train tacotron2 model based on version 02 of dataset (normalized) with ddc up to 360k steps (thanks to Olaf)
-* [x] train pwgan vocoder model (2,75 mio. steps) thanks to erogol
+* trained on dataset v02 (normalized)
+* trained on mozilla tts repo (commit d4319fe)
+* tacotron2 + ddc training for 360k steps (thanks to Olaf)
+* pwgan vocoder model (2,75 mio. steps) thanks to erogol
 * [x] provide audio samples
 * [x] jupyter notebook for testing
 * [x] usage of german phoneme cleaner (thanks to repodiac)
